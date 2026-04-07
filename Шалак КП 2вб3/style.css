@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EED9CD;
+    overflow-x: hidden;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    position: relative;
+    left: 50px;
+    top: 10px;
+}
+
+.link {
+    font-size: 30px;
+    display: flex;
+    gap: 150px;
+    position: relative;
+    left: 280px;
+    bottom: 80px;
+    font-family: 'Raleway';
+}
+
+.link a {
+color: black;
+text-decoration: none;
+}
+
+.fotoglav {
+     max-height:1000px;
+}
+
+.Foto1glav {
+    position: relative;
+    width: 600px;
+    height: auto;
+    top: 80px;
+    left: 30px;
+}
+
+.Foto2glav {
+    position: relative;
+    width: 350px;
+    height: auto;
+    top: 80px;
+    right: 250px;
+}
+
+.logotext {
+    position: relative;
+    font-size: 80px;
+    color: #2C190B;
+    font-family: 'Kalnia';
+    left: 850px;
+    bottom: 700px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.text1 {
+    font-size: 30px;
+    color: #2C190B;
+    position: relative;
+    left: 750px;
+    bottom: 550px;
+    font-family: 'Raleway';
+}
+
+.detstvo {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 50px;
+}
+
+.textD {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 400px;
+}
+
+.textD2 {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 350px;
+}
+
+.shkola {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 50px;
+}
+
+.textS {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 400px;
+}
+
+.textS2 {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 350px;
+}
+
+.friend {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 50px;
+    bottom: 50px;
+}
+
+.textF {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 420px;
+}
+
+.textF2 {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 380px;
+}
+
+.love {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 50px;
+    bottom: 100px;
+}
+
+.textL {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 40px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 450px;
+}
+
+.textL2 {
+    position: relative;
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Raleway';
+    left: 650px;
+    bottom: 400px;
+}
+
+.fotochki {
+    max-height: 2250px;
+
+}
