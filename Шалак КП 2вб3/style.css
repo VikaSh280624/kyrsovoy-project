@@ -71,6 +71,11 @@ text-decoration: none;
     font-family: 'Raleway';
 }
 
+.fotochki a {
+    text-decoration: none;
+    color: black;
+}
+
 .detstvo {
     position: relative;
     width: 500px;
@@ -80,8 +85,6 @@ text-decoration: none;
 
 .textD {
     position: relative;
-    color: black;
-    text-decoration: none;
     font-size: 40px;
     font-family: 'Raleway';
     left: 650px;
@@ -107,8 +110,6 @@ text-decoration: none;
 
 .textS {
     position: relative;
-    color: black;
-    text-decoration: none;
     font-size: 40px;
     font-family: 'Raleway';
     left: 650px;
@@ -135,8 +136,6 @@ text-decoration: none;
 
 .textF {
     position: relative;
-    color: black;
-    text-decoration: none;
     font-size: 40px;
     font-family: 'Raleway';
     left: 650px;
@@ -163,8 +162,6 @@ text-decoration: none;
 
 .textL {
     position: relative;
-    color: black;
-    text-decoration: none;
     font-size: 40px;
     font-family: 'Raleway';
     left: 650px;
@@ -183,5 +180,58 @@ text-decoration: none;
 
 .fotochki {
     max-height: 2250px;
+}
+
+footer {
+    background-color: #D8C2B6;
+    position: relative;
+    top: 200px;
+}
+
+.podvallogo {
+    position: relative;
+    left: 30px;
+    top: 30px;
+}
+
+.podval-link {
+    position: relative;
+    left: 250px;
+    bottom: 80px;
+    font-size: 24px;
+    font-family: 'Raleway';
+    word-spacing: 40px;
+}
+
+.podval-link a {
+    text-decoration: none;  
+    color: black;           
+}
+
+.textsoc {
+    position: relative;
+    left: 250px;
+    bottom: 60px;
+    font-size: 22px;
+    font-family: 'Raleway';
+    color: black;  
+}
+
+.photosoc {
+    position: relative;
+    left: 245px;
+    bottom: 40px;
+    display: flex; 
+    gap: 30px;
+}
+
+.posledtext {
+    position: relative;
+    color: #656565;
+    font-size: 20px;
+    font-family: 'Raleway';
+    top: 90px;
+    max-height: 10px;
+    left: 110px;
 
 }
