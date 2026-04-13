@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EED9CD;
+    overflow-x: hidden;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    position: relative;
+    left: 50px;
+    top: 10px;
+}
+
+.link {
+    font-size: 30px;
+    display: flex;
+    gap: 150px;
+    position: relative;
+    left: 280px;
+    bottom: 80px;
+    font-family: 'Raleway';
+}
+
+.link a {
+color: black;
+text-decoration: none;
+}
+
+.fotoglav {
+     max-height:1000px;
+}
+
+.Foto1glav {
+    position: relative;
+    width: 600px;
+    height: auto;
+    top: 80px;
+    left: 30px;
+}
+
+.Foto2glav {
+    position: relative;
+    width: 350px;
+    height: auto;
+    top: 80px;
+    right: 250px;
+}
+
+.vector img {
+    position: relative;
+    width: 350px;
+    height: auto;
+    top: 40px;
+    left: 1000px;
+}
+
+.textglav {
+    position: relative;
+    bottom: 18px;
+    left: 1060px;
+    font-size: 40px;
+    font-family: 'Raleway';
+    color: #2C190B;
+}
+
+.sh1 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 100px;
+    top: 100px;
+}
+
+.v1 {
+    position: relative;
+    left: 55px;
+    top: 200px;
+}
+
+.sh2 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 850px;
+    top: 100px;
+}
+
+.v2 {
+    position: relative;
+    left: 55px;
+    top: 200px;
+}
+
+.sh3 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 100px;
+    top: 100px;
+}
+
+.v3 {
+    position: relative;
+    left: 65px;
+    top: 200px;
+    width: 330px;
+}
+
+.sh4 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 850px;
+    top: 100px;
+}
+
+.v4 {
+    position: relative;
+    left: 55px;
+    top: 310px;
+}
+
+.sh5 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 100px;
+    top: 100px;
+}
+
+.v5 {
+    position: relative;
+    left: 90px;
+    top: 400px;
+    width: 340px;
+}
+
+.sh6 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 850px;
+    top: 100px;
+}
+
+.v6 {
+    position: relative;
+    left: 30px;
+    top: 450px;
+    width: 750px;
+    height: 350px;
+}
+
+.sh7 {
+    position: relative;
+    width: 500px;
+    height: auto;
+    left: 100px;
+    top: 100px;
+}
+
+footer {
+    background-color: #D8C2B6;
+    position: relative;
+    top: 200px;
+}
+
+.podvallogo {
+    position: relative;
+    left: 30px;
+    top: 30px;
+}
+
+.podval-link {
+    position: relative;
+    left: 250px;
+    bottom: 80px;
+    font-size: 24px;
+    font-family: 'Raleway';
+    word-spacing: 40px;
+}
+
+.podval-link a {
+    text-decoration: none;  
+    color: black;           
+}
+
+.textsoc {
+    position: relative;
+    left: 250px;
+    bottom: 60px;
+    font-size: 22px;
+    font-family: 'Raleway';
+    color: black;  
+}
+
+.photosoc {
+    position: relative;
+    left: 245px;
+    bottom: 40px;
+    display: flex; 
+    gap: 30px;
+}
+
+.posledtext {
+    position: relative;
+    color: #656565;
+    font-size: 20px;
+    font-family: 'Raleway';
+    top: 90px;
+    max-height: 10px;
+    left: 110px;
+
+}
