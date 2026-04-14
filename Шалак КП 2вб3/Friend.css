@@ -107,6 +107,81 @@ text-decoration: none;
     bottom: 200px;
 }
 
+.fotki {
+    position: relative;
+    height: 0;  /* вместо max-height: 500px */
+    overflow: visible;
+}
+
+.ff1 {
+    position: relative;
+    bottom: 587px;
+    left: 67px;
+}
+
+.ff2 {
+    position: relative;
+    bottom: 672px;
+    left: 200px;
+}
+
+.ff3 {
+    position: relative;
+    bottom: 763px;
+    left: 332px;
+}
+
+.ff4 {
+    position: relative;
+    bottom: 859px;
+    left: 463px;
+}
+
+.ff5 {
+    position: relative;
+    bottom: 976px;
+    left: 588px;
+}
+
+.ff6 {
+    position: relative;
+    bottom: 760px;
+    left: 67px;
+}
+
+.ff7 {
+    position: relative;
+    bottom: 843px;
+    left: 200px;
+}
+
+.ff8 {
+    position: relative;
+    bottom: 930px;
+    left: 332px;
+}
+
+.ff9 {
+    position: relative;
+    bottom: 1027px;
+    left: 463px;
+}
+
+.ff10 {
+    position: relative;
+    bottom: 1145px;
+    left: 589px;
+}
+
+.ff11 {
+    position: relative;
+    bottom: 100px;
+    left: 425px;
+}
+
+
+
+
 footer {
     background-color: #D8C2B6;
     position: relative;
