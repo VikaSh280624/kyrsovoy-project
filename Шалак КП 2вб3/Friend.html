@@ -19,7 +19,7 @@
         <a href="Shkola.html">Школа</a>
         <a href="Friend.html">Друзья</a>
         <a href="Love.html">Любовь</a>
-        <a href="Test.html">Тест</a>
+        <a href="#" id="testModalLink">Тест</a>
     </div>
 </header>
 <body>
@@ -95,12 +95,6 @@
     <video src="video.mp4" class="ff11" controls></video>
 </div>
 
-
-
-
-
-
-    
 </body>
 
  <footer>
@@ -113,7 +107,7 @@
         <a href="Shkola.html">Школа</a>
         <a href="Friend.html">Друзья</a>
         <a href="Love.html">Любовь</a>
-        <a href="Test.html">Тест</a>
+        <a href="#" id="testModalLink">Тест</a>
 </div>
 <div class="textsoc">
     <p>Мои соц.сети</p>
@@ -134,6 +128,19 @@
 </div>
     </footer>
 
+        <div id="quizModal" class="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Тест обо мне</h3>
+                <button class="close-modal" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                
+                <div style="text-align: center; padding: 1rem;">Загрузка вопросов...</div>
+            </div>
+        </div>
+    </div>
 
+<script src="friend.js"></script>
 
 </html>
